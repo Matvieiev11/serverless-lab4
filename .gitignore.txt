@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform lock
+.terraform.lock.hcl
+
+# Zip (Lambda)
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS credentials (на всякий випадок)
+*.pem
+*.key
