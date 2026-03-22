@@ -7,13 +7,13 @@ crash.log
 # Terraform lock
 .terraform.lock.hcl
 
-# Zip (Lambda)
+# Lambda zip
 *.zip
 
 # OS
 .DS_Store
 Thumbs.db
 
-# AWS credentials (на всякий випадок)
+# AWS keys
 *.pem
 *.key
